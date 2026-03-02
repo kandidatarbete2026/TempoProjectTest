@@ -1,0 +1,33 @@
+{
+    "configurations": [
+        {
+            "name": "TempoProjectTestEditor Editor Linux Development (TempoProjectTest)",
+            "compilerPath": "/home/student/Downloads/Linux_Unreal_Engine_5.6.1/Engine/Extras/ThirdPartyNotUE/SDKs/HostLinux/Linux_x64/v25_clang-18.1.0-rockylinux8/x86_64-unknown-linux-gnu/bin/clang++",
+            "compilerArgs": [
+                "-isysroot",
+                "/home/student/Downloads/Linux_Unreal_Engine_5.6.1/Engine/Extras/ThirdPartyNotUE/SDKs/HostLinux/Linux_x64/v25_clang-18.1.0-rockylinux8/x86_64-unknown-linux-gnu"
+            ],
+            "cStandard": "c17",
+            "cppStandard": "c++20",
+            "intelliSenseMode": "clang-x64",
+            "compileCommands": [
+                "/home/student/Desktop/Kandidatarbete_2026/UE5/TempoProjectTest/.vscode/compileCommands_TempoProjectTest.json"
+            ]
+        },
+        {
+            "name": "Linux",
+            "compilerPath": "/home/student/Downloads/Linux_Unreal_Engine_5.6.1/Engine/Extras/ThirdPartyNotUE/SDKs/HostLinux/Linux_x64/v25_clang-18.1.0-rockylinux8/x86_64-unknown-linux-gnu/bin/clang++",
+            "compilerArgs": [
+                "-isysroot",
+                "/home/student/Downloads/Linux_Unreal_Engine_5.6.1/Engine/Extras/ThirdPartyNotUE/SDKs/HostLinux/Linux_x64/v25_clang-18.1.0-rockylinux8/x86_64-unknown-linux-gnu"
+            ],
+            "cStandard": "c17",
+            "cppStandard": "c++20",
+            "intelliSenseMode": "clang-x64",
+            "compileCommands": [
+                "/home/student/Desktop/Kandidatarbete_2026/UE5/TempoProjectTest/.vscode/compileCommands_Default.json"
+            ]
+        }
+    ],
+    "version": 4
+}
